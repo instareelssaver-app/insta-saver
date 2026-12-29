@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Instagram Link Helper</title>
+</head>
+<body>
+  <h2>Instagram URL Helper</h2>
+  <input id="url" type="url" placeholder="Instagram Reel/Post लिंक पेस्ट करें" />
+  <button onclick="openLink()">खोलें</button>
+  <script>
+    function openLink() {
+      const val = document.getElementById('url').value.trim();
+      if (!val.startsWith('https://www.instagram.com/')) {
+        alert('कृपया सही Instagram लिंक डालें।');
+        return;
+      }
+      window.open(val, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
